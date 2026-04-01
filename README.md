@@ -1,5 +1,9 @@
 # Local Prototype Agent
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-111111)
+![License](https://img.shields.io/badge/License-MIT-16a34a)
+
 Generate small browser prototypes from a natural-language prompt using a **local Ollama model**.
 
 This project turns a prompt into:
@@ -16,6 +20,15 @@ Then it runs a **bounded agent loop**:
 4. commit only if the output passes validation
 
 The goal is not "one-shot codegen." The goal is a usable **product workflow** around local models.
+
+## Features
+
+- local-only prompt-to-prototype flow
+- strict JSON contract for `index.html`, `styles.css`, and `script.js`
+- bounded agent loop with critique and one repair pass
+- static validation before commit
+- no external assets, images, frameworks, or build tooling
+- safe workspace semantics: bad generations do not overwrite the last accepted result
 
 ## Why This Exists
 
